@@ -1,0 +1,11 @@
+open_clip_torch
+tqdm
+pillow
+numpy
+opencv-python
+# PyTorch — install separately with the CPU-only wheel to save ~400MB:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Or just install from PyPI (includes CUDA support, larger download):
+#   pip install torch torchvision
+torch
+torchvision
